@@ -6,7 +6,8 @@
       "WebFetch(domain:arxiv.org)",
       "WebFetch(domain:hai.stanford.edu)",
       "WebFetch(domain:en.wikipedia.org)",
-      "WebFetch(domain:plato.stanford.edu)"
+      "WebFetch(domain:plato.stanford.edu)",
+      "Bash(git add:*)"
     ]
   }
 }
